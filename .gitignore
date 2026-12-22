@@ -1,0 +1,41 @@
+# Build and local environment
+.gradle/
+.kotlin/
+.idea/
+.vscode/
+build/
+out/
+local.properties
+*.iml
+*.class
+*.jar
+*.apk
+*.aab
+*.zip
+.DS_Store
+Thumbs.db
+
+# Credentials, signing and local configuration
+.env
+.env.*
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+*.token
+secrets/
+private/
+credentials.*
+keystore.properties
+
+# Device diagnostics and temporary test output
+*.log
+*.pcap
+*.pcapng
+*.btsnoop
+btsnoop*
+bugreport*
+captures/
+research/
+vectors.md
